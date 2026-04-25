@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quota Nuts | Premium Dry Fruits</title>
+<style>
+:root{--bg:#f5f1e8;--text:#1c1c1c;--card:rgba(255,255,255,.92);--accent:#c89b3c;--shadow:0 15px 35px rgba(0,0,0,.12)}
+body.dark{--bg:#07120e;--text:#fff;--card:rgba(18,34,28,.92);--shadow:0 18px 40px rgba(0,0,0,.35)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif;scroll-behavior:smooth}
+body{background:linear-gradient(135deg,var(--bg),#0f2a1f10),var(--bg);color:var(--text);transition:.4s}
+header{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:18px 6%;backdrop-filter:blur(14px);background:var(--card);box-shadow:var(--shadow)}
+.logo{font-size:32px;font-weight:700;color:var(--accent)} nav a{margin:0 14px;text-decoration:none;color:var(--text);font-weight:600}
+.toggle{border:none;background:var(--accent);padding:10px 16px;border-radius:30px;cursor:pointer;font-weight:700}
+section{padding:90px 6%}
+.hero,.about{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:62px;line-height:1.1}.gold{color:var(--accent)} p{line-height:1.8;font-size:18px;margin:20px 0;color:inherit;opacity:.9}
+.btn{display:inline-block;background:var(--accent);color:#111;padding:16px 30px;border-radius:40px;text-decoration:none;font-weight:700;box-shadow:var(--shadow);transition:.3s}.btn:hover{transform:translateY(-4px) scale(1.02)}
+.visual img,.about img{width:100%;border-radius:28px;box-shadow:var(--shadow);transition:.5s}.visual img:hover,.about img:hover{transform:scale(1.03)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}.card{background:var(--card);padding:28px;border-radius:24px;box-shadow:var(--shadow);transition:.35s}.card:hover{transform:translateY(-10px)}
+.card img{width:100%;height:220px;object-fit:cover;border-radius:18px;margin-bottom:16px}.title{text-align:center;font-size:42px;margin-bottom:40px;color:var(--accent)}
+.testimonial{font-style:italic}.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:var(--card);padding:30px;border-radius:28px;box-shadow:var(--shadow)}
+input,textarea{width:100%;padding:14px;border-radius:14px;border:1px solid #ccc;margin:10px 0;background:#fff}body.dark input,body.dark textarea{background:#102019;color:#fff;border-color:#2d4d3f}
+footer{text-align:center;padding:25px;background:var(--card);margin-top:40px}
+@media(max-width:768px){.hero,.about,.contact-wrap{grid-template-columns:1fr}.hero h1{font-size:42px}nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Quota Nuts</div>
+<nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+</nav>
+<button class="toggle" onclick="document.body.classList.toggle('dark')">Theme</button>
+</header>
+
+<section id="home" class="hero">
+<div>
+<h1>Luxury <span class="gold">Dry Fruits</span> For Healthy Living</h1>
+<p>Quota Nuts delivers hand-selected almonds, walnuts, pistachios and berries in premium packaging that feels elegant and tastes natural.</p>
+<a href="#products" class="btn">Explore Collection</a>
+</div>
+<div class="visual"><img src="packinging.jpeg"Quota Nuts Packaging"></div>
+</section>
+
+<section id="about" class="about">
+<img src="product2.jpeg" alt="Quota Nuts Jar">
+<div>
+<h2 class="title" style="text-align:left;margin-bottom:10px">About Us</h2>
+<p>Quota Nuts blends nutrition with elegance. Every package is designed for customers who want healthy snacks with a premium presentation suitable for home, gifting, and corporate events.</p>
+<p>Our products are 100% natural, preservative free and packed to maintain freshness in every bite.</p>
+</div>
+</section>
+
+<section id="products">
+<h2 class="title">Featured Products</h2>
+<div class="grid">
+<div class="card"><img src="product1.jpeg"><h3>Signature Pouch</h3><p>Elegant resealable premium mix pouch for daily nutrition.</p></div>
+<div class="card"><img src="product2.jpeg"><h3>Luxury Jar</h3><p>Stylish transparent jar perfect for gifts and display.</p></div>
+<div class="card"><img src="packinging.jpeg"><h3>Prototype Gift Box</h3><p>Premium presentation for exhibitions and events.</p></div>
+</div>
+</section>
+
+<section id="testimonials">
+<h2 class="title">Customer Love</h2>
+<div class="grid">
+<div class="card testimonial">
+<img src="ayesha.png" alt="Ayesha" style="width:80px;height:80px;border-radius:50%;object-fit:cover;margin:0 auto 16px;display:block;">
+“Fresh taste, beautiful design and excellent quality.”<br><br><strong>— Ayesha</strong>
+</div>
+<div class="card testimonial">
+<img src="humza.png" alt="Hamza" style="width:80px;height:80px;border-radius:50%;object-fit:cover;margin:0 auto 16px;display:block;">
+“The packaging instantly gives a luxury impression.”<br><br><strong>— Hamza</strong>
+</div>
+<div class="card testimonial">
+<img src="sarah.png" alt="Sarah" style="width:80px;height:80px;border-radius:50%;object-fit:cover;margin:0 auto 16px;display:block;">
+“Perfect product for healthy gifting.”<br><br><strong>— Sarah</strong>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact Us</h2>
+<div class="contact-wrap">
+<div>
+<h3>Get in Touch</h3>
+<p>For wholesale orders, retail partnerships, and custom gift packaging contact Quota Nuts today.</p>
+<p><strong>Phone:</strong> +92 3490863089</p>
+<p><strong>Email:</strong> info@quotanuts.com</p>
+</div>
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button class="btn" type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>© 2026 Quota Nuts — Premium Dry Fruits</footer>
+</body>
+</html>
